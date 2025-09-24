@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    inlineCss: true,
+    reactCompiler: true,
+    staleTimes: {
+      dynamic: 30,
+    },
+    viewTransition: true,
+  },
+  typedRoutes: true,
 };
 
-export default nextConfig;
+module.exports = nextConfig;
